@@ -1,76 +1,135 @@
-# HavocMercury
+ <!-- HAVOCMERCURY PROFILE README -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:071b16,100:00ff99&height=180&section=header&text=Havoc%20Mercury&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" />
-</p>
+<div align="center">
 
-<h3 align="center">Building things. Breaking things. Learning how everything works.</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:100D1C,50:24163D,100:6D42A6&height=200&section=header&text=HavocMercury&fontSize=52&fontColor=EDE5FF&animation=fadeIn&fontAlignY=38&desc=BUILDING%20BEYOND%20THE%20ORDINARY&descSize=13&descAlignY=60&descColor=C4A9FF" width="100%"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Cybersecurity-0d1117?style=for-the-badge&logo=kalilinux&logoColor=00ff99" />
-  <img src="https://img.shields.io/badge/Web_Development-0d1117?style=for-the-badge&logo=react&logoColor=00ff99" />
-  <img src="https://img.shields.io/badge/Creative_Tech-0d1117?style=for-the-badge&logo=figma&logoColor=00ff99" />
-</p>
+### `Building things. Breaking things. Learning how everything works.`
+
+[![GitHub](https://img.shields.io/badge/GitHub-HavocMercury-18131F?style=for-the-badge&logo=github&logoColor=C4A9FF)](https://github.com/HavocMercury)
+[![Profile Views](https://komarev.com/ghpvc/?username=HavocMercury&style=for-the-badge&color=6D42A6&label=PROFILE+VIEWS)](https://github.com/HavocMercury)
+
+</div>
 
 ---
 
-### `whoami`
+## `01 / whoami`
 
-Hey, I'm **Arya** — a Computer Science student interested in the intersection of technology, security, and design.
+Hey, I'm **Arya Roy** — a Computer Science student who enjoys building things, experimenting with technology, and figuring out what's happening under the hood.
 
-- Exploring **Cybersecurity & Ethical Hacking**
-- Building for the web with **JavaScript & React**
-- Interested in **UI/UX, creative development & AI**
-- Learning by building, experimenting, and breaking stuff (responsibly).
+I'm interested in the intersection of **software development, cybersecurity, and design**.
 
-I like understanding what's happening under the hood, not just making things work.
+- Exploring **Web Development** with React and JavaScript.
+- Learning **Cybersecurity**, networking and Linux.
+- Building projects with **C, Python and TypeScript**.
+- Experimenting with **UI/UX and creative development**.
+- Constantly learning, breaking things, and building them better.
 
-### `tech_stack`
+> I don't just want to know how something works. I want to know why.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,python,java,html,css,js,react,tailwind,figma,git,github,vscode,linux&theme=dark" />
-</p>
+---
 
-### `currently_exploring`
+## `02 / tech_stack`
 
-```text
-01 / Web Development       → React, JavaScript, UI/UX
-02 / Cybersecurity         → Linux, Networking, Security
-03 / Computer Science      → C, DSA, Problem Solving
-04 / Creative Development  → Interactive & Experimental UI
+<div align="center">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=c,python,java,kotlin,js,ts&theme=dark" />
+
+**DEVELOPMENT**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,vite&theme=dark" />
+
+**TOOLS & ENVIRONMENT**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,androidstudio&theme=dark" />
+
+</div>
+
+---
+
+## `03 / featured_projects`
+
+### ⭐ star-it-bro
+
+**A VS Code extension to keep your important files, folders and projects one click away.**
+
+- Star and unstar files, folders and workspace projects.
+- Persistent favourites across VS Code restarts.
+- Dedicated starred section in the Explorer.
+- Automatic tracking of renamed and moved items.
+
+`TypeScript` `VS Code API`
+
+[VIEW REPOSITORY →](https://github.com/HavocMercury/star-it-bro)
+
+### 🐍 Simple Snake Game
+
+A classic Snake game built using Python. One of my early experiments with programming logic and game development.
+
+`Python`
+
+[VIEW REPOSITORY →](https://github.com/HavocMercury/Simple-Snake-Game)
+
+### 🎯 Guess The Number
+
+A console-based number guessing game built in C, featuring random number generation and an attempt counter.
+
+`C`
+
+[VIEW REPOSITORY →](https://github.com/HavocMercury/guess-the-number.c)
+
+### 🧮 Calculator
+
+A Python calculator project and an ongoing learning experiment.
+
+`Python`
+
+[VIEW REPOSITORY →](https://github.com/HavocMercury/Calculator-)
+
+---
+
+## `04 / github_activity`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=HavocMercury&show_icons=true&hide_border=true&bg_color=100D1C&title_color=C4A9FF&icon_color=A78BFA&text_color=E4DDF0&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HavocMercury&layout=compact&hide_border=true&bg_color=100D1C&title_color=C4A9FF&text_color=E4DDF0" />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=HavocMercury&hide_border=true&background=100D1C&ring=A78BFA&fire=C4A9FF&currStreakLabel=C4A9FF&sideLabels=E4DDF0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9A8CAB" />
+
+</div>
+
+---
+
+## `05 / currently_exploring`
+
+```bash
+$ cat current_focus.txt
+
+> Building better projects
+> Strengthening DSA fundamentals
+> Exploring cybersecurity
+> Learning modern web technologies
+> Experimenting with creative UI
 ```
 
-### `featured_projects`
-
-- **GramSetu** — A voice-first civic grievance and welfare tracking platform.
-- **Synkro** — A collaborative workspace exploring real-time editing.
-- **Portfolio** — A personal space for development, photography, and experimentation.
-
-### `github_activity`
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=HavocMercury&show_icons=true&theme=transparent&hide_border=true&title_color=00ff99&icon_color=00ff99&text_color=c9d1d9" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HavocMercury&layout=compact&theme=transparent&hide_border=true&title_color=00ff99&text_color=c9d1d9" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=HavocMercury&theme=transparent&hide_border=true&ring=00ff99&fire=00ff99&currStreakLabel=00ff99" width="70%" />
-</p>
-
 ---
 
-### `connect`
+## `06 / connect`
 
-<p align="center">
-  <a href="https://github.com/HavocMercury">
-    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <i>"The best way to understand a system is to explore how it works."</i>
-</p>
+**Always open to learning, collaborating and building something interesting.**
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00ff99,100:000000&height=3&section=footer" width="100%" />
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-18131F?style=for-the-badge&logo=github&logoColor=C4A9FF)](https://github.com/HavocMercury)
+
+<br/>
+
+*"The best way to understand a system is to explore how it works."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D42A6,50:24163D,100:100D1C&height=110&section=footer" width="100%"/>
+
+</div>
