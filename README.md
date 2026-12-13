@@ -1,7 +1,7 @@
 # HavocMercury
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:071b16,100:00ff99&height=180&section=header&text=HAVOC%20MERCURY&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:071b16,100:00ff99&height=180&section=header&text=Havoc%20Mercury&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=50" width="100%" />
 </p>
 
 <h3 align="center">Building things. Breaking things. Learning how everything works.</h3>
