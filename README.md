@@ -1,4 +1,5 @@
- <!-- HAVOCMERCURY PROFILE README -->
+
+<!-- HAVOCMERCURY PROFILE README -->
 
 <div align="center">
 
@@ -64,6 +65,14 @@ I'm interested in the intersection of **software development, cybersecurity, and
 
 [VIEW REPOSITORY →](https://github.com/HavocMercury/star-it-bro)
 
+### ✋ tuff-ascii-hand
+
+**An OpenCV-based side project exploring hand visuals through ASCII art.**
+
+`Python` `OpenCV`
+
+[VIEW REPOSITORY →](https://github.com/HavocMercury/tuff-ascii-hand)
+
 ### 🐍 Simple Snake Game
 
 A classic Snake game built using Python. One of my early experiments with programming logic and game development.
@@ -79,14 +88,6 @@ A console-based number guessing game built in C, featuring random number generat
 `C`
 
 [VIEW REPOSITORY →](https://github.com/HavocMercury/guess-the-number.c)
-
-### 🧮 Calculator
-
-A Python calculator project and an ongoing learning experiment.
-
-`Python`
-
-[VIEW REPOSITORY →](https://github.com/HavocMercury/Calculator-)
 
 ---
 
