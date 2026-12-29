@@ -24,7 +24,6 @@ Hey, I'm **Arya Roy**, a Computer Science student who enjoys building things, ex
 <a href="https://github.com/HavocMercury/my-portfolio"><img src="assets/my-portfolio.svg" width="49%" alt="my-portfolio: My personal portfolio"/></a>
 <a href="https://github.com/HavocMercury/Simple-Snake-Game"><img src="assets/snake.svg" width="49%" alt="Simple-Snake-Game: A classic Snake game"/></a>
 <a href="https://github.com/HavocMercury/guess-the-number.c"><img src="assets/guess.svg" width="49%" alt="guess-the-number.c: Console number guessing game"/></a>
-<a href="https://github.com/HavocMercury/Calculator-"><img src="assets/calc.svg" width="49%" alt="Calculator-: An ongoing learning experiment"/></a>
 
 </div>
 
