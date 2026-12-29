@@ -2,6 +2,8 @@
 
 <img src="assets/banner.svg" width="100%" alt="Arya Roy: a pagoda at dusk behind a blooming sakura tree"/>
 
+<img src="https://komarev.com/ghpvc/?username=HavocMercury&style=flat-square&color=e28fab&label=visitors" alt="profile views"/>
+
 ### `Building things. Breaking things. Learning how everything works.`
 
 🌸 currently rewiring myself ・ fuelled by music and coffee ☕
@@ -24,6 +26,7 @@ Hey, I'm **Arya Roy**, a Computer Science student who enjoys building things, ex
 <a href="https://github.com/HavocMercury/my-portfolio"><img src="assets/my-portfolio.svg" width="49%" alt="my-portfolio: My personal portfolio"/></a>
 <a href="https://github.com/HavocMercury/Simple-Snake-Game"><img src="assets/snake.svg" width="49%" alt="Simple-Snake-Game: A classic Snake game"/></a>
 <a href="https://github.com/HavocMercury/guess-the-number.c"><img src="assets/guess.svg" width="49%" alt="guess-the-number.c: Console number guessing game"/></a>
+<a href="https://github.com/HavocMercury/Calculator-"><img src="assets/calc.svg" width="49%" alt="Calculator-: An ongoing learning experiment"/></a>
 
 </div>
 
