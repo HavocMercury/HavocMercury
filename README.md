@@ -25,7 +25,7 @@ Hey, I'm **Arya Roy**, a Computer Science student who enjoys building things, ex
 <a href="https://github.com/HavocMercury/star-it-bro"><img src="assets/star-it-bro.svg" width="49%" alt="star-it-bro: Star your key files and folders in VS Code"/></a>
 <a href="https://github.com/HavocMercury/my-portfolio"><img src="assets/my-portfolio.svg" width="49%" alt="my-portfolio: My personal portfolio"/></a>
 <a href="https://github.com/HavocMercury/Simple-Snake-Game"><img src="assets/snake.svg" width="49%" alt="Simple-Snake-Game: A classic Snake game"/></a>
-<a href="https://github.com/HavocMercury/Synkro-Synora-Hackathon"><img src="assets/synkro.svg" width="49%" alt="Synrko: Real-time Multi-user doc editor"/></a>
+<a href="https://github.com/HavocMercury/Synkro-Synora-Hackathon"><img src="assets/synkrorel.svg" width="49%" alt="Synrko: Real-time Multi-user doc editor"/></a>
 
 </div>
 
