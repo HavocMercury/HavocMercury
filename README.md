@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner-sumie2-optimized.svg" width="100%" alt="Arya Roy: a pagoda at dusk behind a blooming sakura tree"/>
+<img src="assets/banner.svg" width="100%" alt="Arya Roy: a pagoda at dusk behind a blooming sakura tree"/>
 
 <img src="https://komarev.com/ghpvc/?username=HavocMercury&style=flat-square&color=e28fab&label=visitors" alt="profile views"/>
 
