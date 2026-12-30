@@ -16,7 +16,7 @@ Hey, I'm **Arya Roy**, a Computer Science student who enjoys building things, ex
 
 > I don't just want to know how something works. I want to know why.
 
-<img src="assets/fuji-sumie-optimized.svg" width="100%" alt="Mount Fuji over a still lake, framed by cherry blossoms"/>
+<img src="assets/fuji-sumie.svg" width="100%" alt="Mount Fuji over a still lake, framed by cherry blossoms"/>
 
 ## 🏮 Top repos
 
@@ -39,7 +39,7 @@ Hey, I'm **Arya Roy**, a Computer Science student who enjoys building things, ex
 
 </div>
 
-<img src="assets/moon-bough-sumie-optimized.svg" width="100%" alt="A blossoming bough beneath a full moon"/>
+<img src="assets/moon-bough-sumie.svg" width="100%" alt="A blossoming bough beneath a full moon"/>
 
 ## 🍵 Currently exploring
 
